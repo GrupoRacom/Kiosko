@@ -1,0 +1,212 @@
+╔══════════════════════════════════════════════════════════════╗
+║       INSTRUCCIONES PARA SUBIR A GITHUB                     ║
+║       Publicidad Quiosco - Guía Paso a Paso                ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ PASO 1: REPOSITORIO LOCAL CREADO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El repositorio git local ya está inicializado y el primer
+commit ya está hecho. ✓
+
+Commit realizado: "🎉 Initial commit - Publicidad Quiosco v1.0.1"
+
+
+📦 PASO 2: CREAR REPOSITORIO EN GITHUB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Ve a GitHub: https://github.com
+
+2. Inicia sesión en tu cuenta
+
+3. Haz clic en el botón "+" (arriba derecha) → "New repository"
+
+4. Configura el repositorio:
+   
+   📝 Repository name: publicidad-quiosco
+   
+   📄 Description: 
+   Aplicación de escritorio para reproducir publicidad en 
+   modo quiosco (pantalla completa). Desarrollada con Electron.
+   
+   🔓 Public o Private: Tu elección
+      • Public: Visible para todos
+      • Private: Solo tú puedes verlo
+   
+   ⚠️ IMPORTANTE: NO marques ninguna de estas opciones:
+      [ ] Add a README file
+      [ ] Add .gitignore
+      [ ] Choose a license
+   
+   (Ya tenemos estos archivos en el proyecto)
+
+5. Clic en "Create repository"
+
+
+🔗 PASO 3: CONECTAR CON GITHUB
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Después de crear el repositorio, GitHub te mostrará instrucciones.
+Usa las de "…or push an existing repository from the command line"
+
+Ejecuta estos comandos en PowerShell:
+
+1. Configurar el remote (reemplaza TU_USUARIO con tu usuario):
+
+   git remote add origin https://github.com/TU_USUARIO/publicidad-quiosco.git
+
+2. Renombrar la rama a 'main' (GitHub usa 'main' por defecto):
+
+   git branch -M main
+
+3. Subir el código:
+
+   git push -u origin main
+
+
+📝 EJEMPLO COMPLETO DE COMANDOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# Reemplaza "TU_USUARIO" con tu usuario de GitHub
+git remote add origin https://github.com/TU_USUARIO/publicidad-quiosco.git
+git branch -M main
+git push -u origin main
+
+
+🔐 PASO 4: AUTENTICACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Cuando hagas push, GitHub te pedirá autenticación.
+
+OPCIÓN A: Personal Access Token (Recomendado)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Ve a GitHub → Settings → Developer settings
+2. Personal access tokens → Tokens (classic)
+3. "Generate new token" → "Generate new token (classic)"
+4. Nombre: "Publicidad Quiosco"
+5. Expiration: 90 days (o lo que prefieras)
+6. Scopes: Marca "repo" (todos los permisos de repositorio)
+7. "Generate token"
+8. COPIA EL TOKEN (no lo volverás a ver)
+9. Úsalo como contraseña cuando git te lo pida
+
+OPCIÓN B: GitHub Desktop
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Descarga GitHub Desktop y úsalo para subir el proyecto
+de forma visual (más fácil).
+
+
+✅ PASO 5: VERIFICAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Ve a tu repositorio en GitHub
+2. Deberías ver todos tus archivos
+3. El README.md se mostrará en la página principal
+
+
+📦 PASO 6: SUBIR RELEASES (EJECUTABLES)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para compartir los archivos .exe compilados:
+
+1. En tu repositorio de GitHub, ve a "Releases"
+
+2. Clic en "Create a new release"
+
+3. Configurar:
+   - Tag version: v1.0.1
+   - Release title: v1.0.1 - Primera versión
+   - Description:
+     
+     ## ✨ Características
+     - Modo quiosco con pantalla completa
+     - Soporte para imágenes y videos
+     - Versión portable y con instalador
+     - Transiciones suaves
+     
+     ## 📥 Descargas
+     - **Publicidad-Quiosco-Portable.exe**: Versión portable (recomendada)
+     - **Publicidad Quiosco Setup 1.0.0.exe**: Instalador completo
+     
+     ## 📖 Documentación
+     Ver el [README](../README.md) para instrucciones completas.
+
+4. Arrastra estos archivos desde tu carpeta dist/:
+   - Publicidad-Quiosco-Portable.exe
+   - Publicidad Quiosco Setup 1.0.0.exe
+
+5. Clic en "Publish release"
+
+
+🔄 COMANDOS ÚTILES PARA EL FUTURO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Después de hacer cambios en el futuro:
+
+# Ver estado
+git status
+
+# Agregar cambios
+git add .
+
+# Hacer commit
+git commit -m "Descripción de los cambios"
+
+# Subir a GitHub
+git push
+
+# Ver historial
+git log --oneline
+
+
+📱 COMPARTIR TU REPOSITORIO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Una vez subido, comparte esta URL:
+https://github.com/TU_USUARIO/publicidad-quiosco
+
+Las personas podrán:
+✅ Ver el código
+✅ Descargar el proyecto
+✅ Descargar los ejecutables (desde Releases)
+✅ Reportar issues
+✅ Hacer fork del proyecto
+
+
+🎨 OPCIONAL: PERSONALIZAR README
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+En el README.md, puedes agregar:
+
+- Screenshots de la aplicación
+- GIFs mostrando cómo funciona
+- Tu nombre/información de contacto
+- Badges personalizados
+
+Ejemplo para agregar imagen:
+![Screenshot](screenshots/demo.png)
+
+
+💡 CONSEJOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Haz commits frecuentes con mensajes descriptivos
+✅ Usa ramas para features nuevas
+✅ Actualiza el README cuando agregues features
+✅ Crea releases para cada versión
+✅ Responde a issues y pull requests
+
+
+═══════════════════════════════════════════════════════════════
+        ✅ TODO LISTO PARA SUBIR A GITHUB ✅               
+═══════════════════════════════════════════════════════════════
+
+SIGUIENTE PASO: Crea el repositorio en GitHub y ejecuta:
+
+git remote add origin https://github.com/TU_USUARIO/publicidad-quiosco.git
+git branch -M main
+git push -u origin main
+
+¡Éxito con tu proyecto! 🚀
