@@ -7,25 +7,8 @@ let kioskWindow = null;
 
 // Determinar la ruta correcta del contenido según el entorno
 function getContentDir() {
-  // En producción (app empaquetada)
-  if (app.isPackaged) {
-    // Intentar primero en la carpeta del ejecutable (portable)
-    const exePath = process.execPath;
-    const exeDir = path.dirname(exePath);
-    const portableDir = path.join(exeDir, 'publicidad_contenido');
-    
-    // Si existe en la carpeta del ejecutable, usarla
-    if (fs.existsSync(portableDir)) {
-      return portableDir;
-    }
-    
-    // Si no, usar la carpeta de recursos extraídos
-    const resourcesPath = process.resourcesPath;
-    return path.join(resourcesPath, 'publicidad_contenido');
-  } else {
-    // En desarrollo, usar la ruta normal
-    return path.join(__dirname, 'publicidad_contenido');
-  }
+  // RUTA FIJA: Usar siempre C:\publicidad_contenido
+  return 'C:\\publicidad_contenido';
 }
 
 // Ruta del contenido
