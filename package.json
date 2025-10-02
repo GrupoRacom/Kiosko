@@ -1,0 +1,68 @@
+{
+  "name": "publicidad-quiosco",
+  "version": "1.0.0",
+  "description": "Aplicación de quiosco para reproducir publicidad en pantalla completa",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "keywords": [
+    "kiosk",
+    "publicidad",
+    "electron"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  },
+  "build": {
+    "appId": "com.publicidad.quiosco",
+    "productName": "Publicidad Quiosco",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!publicidad_contenido/*",
+      "!node_modules/*",
+      "!dist/*",
+      "!.git/*"
+    ],
+    "extraResources": [
+      {
+        "from": "publicidad_contenido",
+        "to": "publicidad_contenido",
+        "filter": ["**/*"]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Publicidad Quiosco"
+    },
+    "portable": {
+      "artifactName": "Publicidad-Quiosco-Portable.exe"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "build/icon.icns"
+    }
+  }
+}

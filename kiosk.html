@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modo Quiosco</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      cursor: none !important;
+    }
+
+    body {
+      background: #000;
+      overflow: hidden;
+      width: 100vw;
+      height: 100vh;
+    }
+
+    #container {
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+
+    .media-item {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      transition: opacity 0.5s ease-in-out;
+      object-fit: contain;
+      background: #000;
+    }
+
+    .media-item.active {
+      opacity: 1;
+      z-index: 10;
+    }
+
+    .media-item.fadeout {
+      opacity: 0;
+      z-index: 5;
+    }
+
+    .loading {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      font-family: Arial, sans-serif;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    .error {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      color: #ff6b6b;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 10px;
+      border-radius: 5px;
+      max-width: 400px;
+      z-index: 1000;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div class="loading" id="loading">Cargando contenido...</div>
+  </div>
+
+  <script>
+    const { ipcRenderer } = require('electron');
+    
+    let files = [];
+    let currentIndex = 0;
+    let isPlaying = false;
+    let currentMediaElement = null;
+
+    const IMAGE_DURATION = 10000; // 10 segundos
+    const TRANSITION_DURATION = 500; // 0.5 segundos
+
+    async function init() {
+      // Cargar archivos
+      files = await ipcRenderer.invoke('get-content-files');
+      
+      const loadingEl = document.getElementById('loading');
+      
+      if (files.length === 0) {
+        loadingEl.textContent = 'No hay archivos en la carpeta de contenido.\nColoca imágenes o videos en la carpeta "publicidad_contenido".';
+        setTimeout(() => {
+          ipcRenderer.send('close-kiosk-from-inside');
+        }, 3000);
+        return;
+      }
+
+      loadingEl.style.display = 'none';
+      startPlayback();
+    }
+
+    function createMediaElement(file) {
+      const container = document.getElementById('container');
+      let element;
+
+      if (file.type === 'image') {
+        element = document.createElement('img');
+        element.src = file.path;
+      } else {
+        element = document.createElement('video');
+        element.src = file.path;
+        element.muted = false;
+        element.preload = 'auto';
+      }
+
+      element.classList.add('media-item');
+      container.appendChild(element);
+      
+      return element;
+    }
+
+    function showError(message) {
+      console.error(message);
+      
+      const errorEl = document.createElement('div');
+      errorEl.classList.add('error');
+      errorEl.textContent = message;
+      document.body.appendChild(errorEl);
+      
+      setTimeout(() => {
+        errorEl.remove();
+      }, 5000);
+    }
+
+    async function playMedia(index) {
+      if (index >= files.length) {
+        currentIndex = 0;
+        index = 0;
+      }
+
+      const file = files[index];
+      const previousElement = currentMediaElement;
+
+      try {
+        const mediaElement = createMediaElement(file);
+        currentMediaElement = mediaElement;
+
+        if (file.type === 'image') {
+          // Esperar a que la imagen cargue
+          await new Promise((resolve, reject) => {
+            mediaElement.onload = resolve;
+            mediaElement.onerror = () => reject(new Error(`Error al cargar imagen: ${file.name}`));
+          });
+
+          // Transición
+          if (previousElement) {
+            previousElement.classList.add('fadeout');
+          }
+          
+          mediaElement.classList.add('active');
+
+          // Limpiar elemento anterior después de la transición
+          if (previousElement) {
+            setTimeout(() => {
+              previousElement.remove();
+            }, TRANSITION_DURATION);
+          }
+
+          // Esperar duración de la imagen
+          await new Promise(resolve => setTimeout(resolve, IMAGE_DURATION));
+
+          // Siguiente medio
+          currentIndex++;
+          playMedia(currentIndex);
+
+        } else {
+          // Video
+          await new Promise((resolve, reject) => {
+            mediaElement.onloadedmetadata = () => {
+              // Transición
+              if (previousElement) {
+                previousElement.classList.add('fadeout');
+              }
+              
+              mediaElement.classList.add('active');
+
+              // Limpiar elemento anterior después de la transición
+              if (previousElement) {
+                setTimeout(() => {
+                  previousElement.remove();
+                }, TRANSITION_DURATION);
+              }
+
+              mediaElement.play().catch(err => {
+                reject(new Error(`Error al reproducir video: ${file.name}`));
+              });
+            };
+
+            mediaElement.onended = resolve;
+            mediaElement.onerror = () => reject(new Error(`Error al cargar video: ${file.name}`));
+          });
+
+          // Siguiente medio
+          currentIndex++;
+          playMedia(currentIndex);
+        }
+
+      } catch (error) {
+        showError(error.message);
+        
+        // Limpiar elemento con error
+        if (currentMediaElement) {
+          currentMediaElement.remove();
+        }
+        
+        // Intentar con el siguiente
+        currentIndex++;
+        if (currentIndex >= files.length) {
+          currentIndex = 0;
+        }
+        
+        // Pequeña pausa antes de continuar
+        setTimeout(() => {
+          playMedia(currentIndex);
+        }, 1000);
+      }
+    }
+
+    function startPlayback() {
+      if (isPlaying) return;
+      isPlaying = true;
+      currentIndex = 0;
+      playMedia(currentIndex);
+    }
+
+    // Salir del modo quiosco con clic
+    document.addEventListener('click', () => {
+      ipcRenderer.send('close-kiosk-from-inside');
+    });
+
+    // También permitir salir con tecla Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        ipcRenderer.send('close-kiosk-from-inside');
+      }
+    });
+
+    // Iniciar
+    init();
+  </script>
+</body>
+</html>

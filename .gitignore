@@ -1,0 +1,40 @@
+# Ignorar dependencias
+node_modules/
+
+# Ignorar archivos de construcción
+dist/
+build/
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignorar archivos de log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignorar archivos de configuración local
+.env
+.env.local
+
+# Ignorar archivos temporales
+*.tmp
+*.temp
+~*
+
+# Ignorar carpetas IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignorar contenido de usuario (imágenes/videos)
+# Mantener la carpeta pero no su contenido
+publicidad_contenido/*
+!publicidad_contenido/README.md
+
+# NO ignorar archivos importantes del proyecto
+!.gitignore

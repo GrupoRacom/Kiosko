@@ -1,0 +1,83 @@
+╔══════════════════════════════════════════════════════════════╗
+║         APLICACIÓN DE QUIOSCO PARA PUBLICIDAD               ║
+║              GUÍA RÁPIDA DE INICIO                          ║
+╚══════════════════════════════════════════════════════════════╝
+
+📦 PASO 1: AGREGAR CONTENIDO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Coloca tus archivos de publicidad en la carpeta:
+   📁 publicidad_contenido/
+
+Formatos aceptados:
+   🖼️  Imágenes: .jpg, .jpeg, .png
+   🎬 Videos: .mp4, .avi, .mov
+
+
+🚀 PASO 2: INICIAR LA APLICACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Ejecuta en la terminal:
+   npm start
+
+
+🎮 PASO 3: CONTROLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Activar modo quiosco:
+   ⌨️  Presiona F11
+   ⌨️  Presiona Enter
+   🖱️  Clic en "Iniciar Modo Quiosco"
+
+Salir del modo quiosco:
+   🖱️  Haz clic en cualquier parte de la pantalla
+   ⌨️  Presiona ESC
+
+
+⚙️ CARACTERÍSTICAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ Reproducción automática en bucle
+✅ Pantalla completa sin controles
+✅ Orden alfabético de reproducción
+✅ Imágenes: 10 segundos cada una
+✅ Videos: duración completa
+✅ Transiciones suaves (fade)
+✅ Sin cursor visible en modo quiosco
+
+
+🔧 COMPILAR EJECUTABLE (OPCIONAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Para crear un instalador:
+   npm run build
+
+El instalador se generará en la carpeta: dist/
+
+
+💡 CONSEJOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Nombra tus archivos con números para controlar el orden:
+  01_primera.jpg, 02_segunda.mp4, etc.
+
+• Usa el botón "Recargar Archivos" después de agregar
+  nuevo contenido
+
+• Los videos MP4 con códec H.264 tienen la mejor
+  compatibilidad
+
+
+📞 SOLUCIÓN DE PROBLEMAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+❓ No se ven mis archivos
+   → Verifica que estén en publicidad_contenido/
+   → Comprueba las extensiones de archivo
+   → Usa "Recargar Archivos"
+
+❓ Los videos no se reproducen
+   → Prueba con archivos MP4
+   → Verifica que no estén corruptos
+
+❓ F11 no funciona
+   → Usa el botón en la interfaz
+   → O presiona Enter como alternativa
+
+
+═══════════════════════════════════════════════════════════════
+         ¡Listo! Tu aplicación está configurada          
+═══════════════════════════════════════════════════════════════

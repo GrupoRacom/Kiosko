@@ -1,0 +1,185 @@
+╔══════════════════════════════════════════════════════════════╗
+║     GUÍA DE SOLUCIÓN DE PROBLEMAS - PUBLICIDAD QUIOSCO     ║
+╚══════════════════════════════════════════════════════════════╝
+
+⚠️ SI LA APLICACIÓN NO FUNCIONA EN OTRA PC
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🔍 DIAGNÓSTICO PASO A PASO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. VERIFICAR QUE LA APLICACIÓN SE ABRE
+   ❓ ¿La ventana principal se abre?
+   
+   ✅ SÍ → Continúa al paso 2
+   ❌ NO → Ver sección "NO SE ABRE LA APLICACIÓN"
+
+
+2. VERIFICAR LA RUTA DE CONTENIDO
+   ❓ ¿Aparece la ruta de la carpeta de contenido?
+   
+   ✅ SÍ → Anota la ruta y ve al paso 3
+   ❌ NO → Reinstala la aplicación
+
+
+3. CREAR CARPETA DE CONTENIDO
+   → Abre el Explorador de Windows
+   → Navega a la ruta mostrada en la aplicación
+   → Si la carpeta "publicidad_contenido" NO existe, créala manualmente
+   → Copia archivos de imagen (.jpg, .png) o video (.mp4) ahí
+
+
+4. PROBAR EL MODO QUIOSCO
+   → En la aplicación, clic en "Recargar Archivos"
+   → Verifica que diga "X archivos" (donde X > 0)
+   → Presiona F11 o clic en "Iniciar Modo Quiosco"
+
+
+📍 UBICACIONES TÍPICAS DE LA CARPETA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+INSTALACIÓN COMPLETA:
+C:\Users\[TuUsuario]\AppData\Local\Programs\publicidad-quiosco\resources\publicidad_contenido\
+
+VERSIÓN PORTABLE:
+[Carpeta donde está el .exe]\publicidad_contenido\
+
+
+❌ PROBLEMA: NO SE ABRE LA APLICACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Posibles causas y soluciones:
+
+1. ANTIVIRUS BLOQUEANDO
+   → Desactiva temporalmente el antivirus
+   → Intenta abrir la aplicación nuevamente
+   → Si funciona, agrega una excepción en el antivirus
+
+2. FALTA .NET FRAMEWORK / VISUAL C++
+   → Descarga e instala:
+     • Microsoft Visual C++ Redistributable (todas las versiones)
+     • .NET Framework 4.8
+
+3. WINDOWS SMARTSCREEN
+   → Si aparece "Windows protegió tu PC":
+     • Clic en "Más información"
+     • Clic en "Ejecutar de todas formas"
+
+4. PERMISOS INSUFICIENTES
+   → Clic derecho en el ejecutable
+   → "Ejecutar como administrador"
+
+
+❌ PROBLEMA: SE ABRE PERO NO HAY CARPETA DE CONTENIDO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SOLUCIÓN 1: Crear manualmente
+   1. Anota la ruta mostrada en la aplicación
+   2. Abre el Explorador de Windows
+   3. Navega a esa ruta (puede que tengas que crear carpetas)
+   4. Crea la carpeta "publicidad_contenido"
+   5. Copia tus archivos ahí
+   6. En la app, clic en "Recargar Archivos"
+
+SOLUCIÓN 2: Usar la versión portable
+   1. Descarga "win-unpacked" del paquete de distribución
+   2. Extrae la carpeta completa
+   3. Dentro de esa carpeta, crea "publicidad_contenido"
+   4. Copia tus archivos ahí
+   5. Ejecuta "Publicidad Quiosco.exe"
+
+
+❌ PROBLEMA: NO DETECTA LOS ARCHIVOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Verificar:
+
+1. EXTENSIONES CORRECTAS
+   ✅ Imágenes: .jpg, .jpeg, .png
+   ✅ Videos: .mp4, .avi, .mov
+   ❌ NO: .webp, .gif, .bmp, .mkv, .wmv
+
+2. ARCHIVOS EN LA CARPETA CORRECTA
+   → Los archivos deben estar DIRECTAMENTE en publicidad_contenido/
+   → NO en subcarpetas
+
+3. NOMBRES DE ARCHIVO VÁLIDOS
+   → Sin caracteres especiales raros
+   → Sin espacios al inicio o final
+   → Evita: ¡ ! ¿ ? * < > | : "
+
+4. ARCHIVOS NO CORRUPTOS
+   → Intenta abrir los archivos con otro programa
+   → Si no se abren, están corruptos
+
+
+❌ PROBLEMA: F11 NO FUNCIONA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ALTERNATIVAS:
+
+1. Usar el botón "Iniciar Modo Quiosco"
+2. Presionar la tecla Enter
+3. Configurar otro programa que esté usando F11
+
+
+❌ PROBLEMA: PANTALLA NEGRA EN MODO QUIOSCO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Causas:
+
+1. NO HAY ARCHIVOS
+   → Verifica que haya archivos en la carpeta
+   → Clic en pantalla para salir
+   → Agrega archivos y reintenta
+
+2. ARCHIVOS CORRUPTOS
+   → Todos los archivos están dañados
+   → Reemplázalos con archivos válidos
+
+3. FORMATOS NO SOPORTADOS
+   → Usa solo los formatos listados arriba
+
+
+🔧 REINSTALACIÓN COMPLETA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Si nada funciona:
+
+1. Desinstala la aplicación completamente
+2. Elimina la carpeta:
+   C:\Users\[TuUsuario]\AppData\Local\Programs\publicidad-quiosco\
+3. Reinicia la PC
+4. Reinstala la aplicación
+5. Ejecuta como administrador la primera vez
+
+
+📞 INFORMACIÓN PARA SOPORTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Si necesitas ayuda, proporciona:
+
+✅ Versión de Windows (Windows 10/11)
+✅ ¿Instalación completa o portable?
+✅ ¿La ventana principal se abre?
+✅ ¿Qué ruta muestra la aplicación?
+✅ ¿Cuántos archivos detecta?
+✅ Captura de pantalla de la ventana principal
+✅ Mensaje de error (si aparece alguno)
+
+
+💡 CONSEJOS GENERALES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Usa imágenes en formato JPG o PNG (más compatibles)
+✅ Para videos, MP4 con códec H.264 es el más compatible
+✅ Evita archivos muy pesados (>100 MB por archivo)
+✅ Nombra archivos con números para orden: 01_, 02_, 03_
+✅ No uses caracteres especiales en nombres de archivo
+✅ Mantén los archivos en una sola carpeta, sin subcarpetas
+
+
+═══════════════════════════════════════════════════════════════
+    ¿Sigue sin funcionar? Intenta la versión portable      
+═══════════════════════════════════════════════════════════════

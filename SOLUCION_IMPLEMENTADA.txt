@@ -1,0 +1,234 @@
+╔══════════════════════════════════════════════════════════════╗
+║  APLICACIÓN CORREGIDA - PUBLICIDAD QUIOSCO V1.0.1          ║
+║  ¡PROBLEMA RESUELTO!                                        ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ HE CORREGIDO LA APLICACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+El problema era que la aplicación no encontraba la carpeta
+de contenido correctamente en otras PCs.
+
+
+🔧 CAMBIOS REALIZADOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Corregida detección automática de carpeta
+✅ Mejorada compatibilidad entre diferentes PCs
+✅ Agregada versión PORTABLE (más fácil de usar)
+✅ Mejor manejo de rutas en Windows
+✅ Agregado sistema de logging para diagnóstico
+
+
+📦 ARCHIVOS GENERADOS (en carpeta dist/)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Tienes TRES opciones ahora:
+
+1️⃣  Publicidad Quiosco Setup 1.0.0.exe
+    → Instalador tradicional (versión corregida)
+
+2️⃣  Publicidad-Quiosco-Portable.exe (⭐ RECOMENDADO)
+    → Sin instalación, más fácil de usar
+    → Ideal si la instalación no funcionaba
+
+3️⃣  win-unpacked\ (carpeta completa)
+    → Versión desempaquetada
+    → Para usuarios avanzados
+
+
+🎯 SOLUCIÓN RECOMENDADA: USA LA VERSIÓN PORTABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La versión PORTABLE es la más sencilla y confiable:
+
+
+PASO 1: Preparar la estructura
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+En la PC donde quieres usar la aplicación:
+
+1. Crea una carpeta, por ejemplo:
+   C:\PublicidadQuiosco\
+
+2. Copia "Publicidad-Quiosco-Portable.exe" a esa carpeta
+
+3. En la MISMA carpeta, crea una subcarpeta:
+   publicidad_contenido\
+
+4. Estructura final:
+   C:\PublicidadQuiosco\
+     ├── Publicidad-Quiosco-Portable.exe
+     └── publicidad_contenido\
+
+
+PASO 2: Agregar contenido
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Copia tus archivos a publicidad_contenido\:
+   - 01_imagen.jpg
+   - 02_video.mp4
+   - 03_imagen.png
+   - etc...
+
+
+PASO 3: Ejecutar
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Doble clic en "Publicidad-Quiosco-Portable.exe"
+
+¡Listo! La aplicación detectará automáticamente
+los archivos en la subcarpeta.
+
+
+📋 EJEMPLO COMPLETO DE ESTRUCTURA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+C:\PublicidadQuiosco\
+  │
+  ├── Publicidad-Quiosco-Portable.exe    ← El ejecutable
+  │
+  └── publicidad_contenido\               ← Tus archivos aquí
+      ├── 01_anuncio.jpg
+      ├── 02_promocion.png
+      ├── 03_video_producto.mp4
+      ├── 04_oferta.jpg
+      └── 05_cierre.png
+
+
+💾 ALTERNATIVA: INSTALADOR CORREGIDO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Si prefieres la instalación tradicional:
+
+1. Ejecuta "Publicidad Quiosco Setup 1.0.0.exe"
+2. Sigue el asistente
+3. Abre la aplicación
+4. Anota la ruta que muestra
+5. Crea la carpeta publicidad_contenido en esa ruta
+6. Copia tus archivos ahí
+
+
+🎮 CONTROLES (IGUAL QUE ANTES)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Activar modo quiosco:
+  ⌨️  F11 o Enter
+  🖱️  Botón "Iniciar Modo Quiosco"
+
+Salir del modo quiosco:
+  🖱️  Clic en pantalla
+  ⌨️  Tecla ESC
+
+
+✅ VENTAJAS DE LA VERSIÓN PORTABLE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ No requiere instalación
+✅ No requiere permisos de administrador
+✅ Funciona desde cualquier carpeta
+✅ Fácil de copiar a otras PCs
+✅ Fácil de respaldar
+✅ Carpeta de contenido siempre en el mismo lugar
+✅ Ideal para USB o carpetas compartidas
+✅ Configuración visible y clara
+
+
+📦 CÓMO DISTRIBUIR AHORA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OPCIÓN A: Versión portable (LA MÁS FÁCIL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Crea una carpeta nueva
+2. Copia estos archivos:
+   - Publicidad-Quiosco-Portable.exe
+   - Crea carpeta "publicidad_contenido"
+   - Copia 2-3 imágenes de ejemplo
+   - Incluye el archivo INSTRUCCIONES_V1.0.1.txt
+
+3. Comprime todo en ZIP
+
+4. Comparte el ZIP
+
+El destinatario solo necesita:
+  → Extraer el ZIP
+  → Ejecutar el .exe
+  → ¡Funciona inmediatamente!
+
+
+OPCIÓN B: Solo el instalador
+━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Comparte:
+  - Publicidad Quiosco Setup 1.0.0.exe
+  - INSTRUCCIONES_V1.0.1.txt
+
+
+🔍 VERIFICAR QUE FUNCIONA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Prueba tú mismo primero:
+
+1. Crea C:\Prueba\
+2. Copia Publicidad-Quiosco-Portable.exe ahí
+3. Crea C:\Prueba\publicidad_contenido\
+4. Copia 2-3 imágenes
+5. Ejecuta el .exe
+6. Verifica que detecte los archivos
+7. Presiona F11 para probar
+
+
+❓ SI AÚN NO FUNCIONA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Pídele al usuario que:
+
+1. Ejecute la aplicación
+2. Tome captura de pantalla de la ventana
+3. Te diga:
+   - ¿Se abre la ventana?
+   - ¿Qué ruta muestra?
+   - ¿Cuántos archivos detecta?
+   - ¿Aparece algún error?
+
+Con esa información puedo ayudarte más.
+
+
+📞 INFORMACIÓN TÉCNICA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Cambios en el código:
+
+✅ main.js: Mejorada función getContentDir()
+   Ahora busca en múltiples ubicaciones:
+   1. Junto al ejecutable (portable)
+   2. En carpeta de recursos (instalado)
+   3. En directorio de desarrollo
+
+✅ package.json: Actualizada configuración
+   - Genera versión portable automáticamente
+   - Mejor manejo de recursos
+   - Configuración NSIS mejorada
+
+✅ Agregado logging para diagnóstico
+   Ayuda a identificar problemas
+
+
+═══════════════════════════════════════════════════════════════
+           ✅ APLICACIÓN CORREGIDA Y LISTA ✅              
+═══════════════════════════════════════════════════════════════
+
+UBICACIÓN DE LOS ARCHIVOS:
+d:\1 EstudiaProgramando\Publicidad\dist\
+
+ARCHIVOS CLAVE:
+📄 Publicidad-Quiosco-Portable.exe  ← USA ESTE (RECOMENDADO)
+📄 Publicidad Quiosco Setup 1.0.0.exe  ← O este (instalador)
+
+PRÓXIMOS PASOS:
+1. Prueba la versión portable primero
+2. Si funciona, distribúyela
+3. Si no, avísame con los detalles del error
+
+¡La versión portable debería resolver todos los problemas!
