@@ -1,0 +1,246 @@
+╔══════════════════════════════════════════════════════════════╗
+║    VERSIÓN CON RUTA FIJA - LISTA PARA DISTRIBUCIÓN         ║
+║    Publicidad Quiosco - C:\publicidad_contenido            ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ COMPILACIÓN COMPLETADA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Fecha: Octubre 2, 2025 - 6:35 PM
+Estado: EXITOSO ✓
+Configuración: RUTA FIJA en C:\publicidad_contenido
+
+
+🎯 CAMBIO PRINCIPAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La aplicación ahora busca SIEMPRE el contenido en:
+
+    📁 C:\publicidad_contenido\
+
+No importa dónde instales o ejecutes la aplicación.
+
+
+📦 ARCHIVOS EJECUTABLES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ubicación: d:\1 EstudiaProgramando\Publicidad\dist\
+
+1️⃣  Publicidad-Quiosco-Portable.exe
+    📏 Tamaño: 79.13 MB
+    📅 Fecha: Oct 2, 2025 - 6:35:27 PM
+    💡 Uso: Sin instalación, ejecutar directamente
+    
+2️⃣  Publicidad Quiosco Setup 1.0.0.exe
+    📏 Tamaño: 96.14 MB
+    📅 Fecha: Oct 2, 2025 - 6:35:24 PM
+    💡 Uso: Instalador con asistente
+
+
+📝 ARCHIVO DE INSTRUCCIONES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 INSTRUCCIONES_RUTA_FIJA.txt (incluido en dist/)
+   - Instrucciones completas paso a paso
+   - Solución de problemas
+   - Ejemplos de uso
+
+
+🚀 INSTRUCCIONES PARA EL USUARIO FINAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PASO 1: Crear carpeta
+━━━━━━━━━━━━━━━━━━━━
+
+En Windows Explorer:
+1. Ve a C:\
+2. Crea una carpeta llamada: publicidad_contenido
+3. Ruta final: C:\publicidad_contenido\
+
+
+PASO 2: Agregar contenido
+━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Abre: C:\publicidad_contenido\
+2. Copia tus imágenes (.jpg, .png) y videos (.mp4)
+3. Nombra con números: 01_imagen.jpg, 02_video.mp4, etc.
+
+Ejemplo:
+C:\publicidad_contenido\
+  ├── 01_anuncio.jpg
+  ├── 02_promocion.png
+  ├── 03_video.mp4
+  └── 04_cierre.jpg
+
+
+PASO 3: Ejecutar aplicación
+━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OPCIÓN A: Portable
+  - Ejecuta: Publicidad-Quiosco-Portable.exe
+  - Desde cualquier ubicación
+
+OPCIÓN B: Instalador
+  - Ejecuta: Publicidad Quiosco Setup 1.0.0.exe
+  - Sigue el asistente
+  - Abre desde menú inicio
+
+
+PASO 4: Usar la aplicación
+━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. La app mostrará: C:\publicidad_contenido
+2. Mostrará el número de archivos detectados
+3. Presiona F11 o Enter para pantalla completa
+4. Clic en pantalla para salir
+
+
+✨ VENTAJAS DE ESTA CONFIGURACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Ruta fija y fácil de recordar: C:\publicidad_contenido
+✅ El contenido está siempre en el mismo lugar
+✅ Fácil de actualizar archivos
+✅ No importa dónde esté el ejecutable
+✅ Facilita el soporte técnico
+✅ Ideal para múltiples instalaciones
+
+
+📤 CÓMO DISTRIBUIR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MÉTODO 1: Archivo único (Recomendado)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Comparte:
+  • Publicidad-Quiosco-Portable.exe
+  • INSTRUCCIONES_RUTA_FIJA.txt
+
+Instrucciones al usuario:
+  1. Crea C:\publicidad_contenido\
+  2. Copia tus archivos ahí
+  3. Ejecuta el .exe
+
+
+MÉTODO 2: Instalador completo
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Comparte:
+  • Publicidad Quiosco Setup 1.0.0.exe
+  • INSTRUCCIONES_RUTA_FIJA.txt
+
+Instrucciones al usuario:
+  1. Crea C:\publicidad_contenido\
+  2. Copia tus archivos ahí
+  3. Instala la aplicación
+  4. Ejecuta desde menú inicio
+
+
+MÉTODO 3: Paquete completo con ejemplos
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Crea un ZIP con:
+  • Publicidad-Quiosco-Portable.exe
+  • INSTRUCCIONES_RUTA_FIJA.txt
+  • contenido_ejemplo\ (2-3 imágenes de muestra)
+  • README.txt (instrucciones breves)
+
+
+🔄 ACTUALIZAR CONTENIDO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para cambiar el contenido:
+
+1. Abre: C:\publicidad_contenido\
+2. Modifica, agrega o elimina archivos
+3. En la aplicación: "🔄 Recargar Archivos"
+4. ¡Listo!
+
+
+💾 INSTALACIÓN EN MÚLTIPLES PCS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para instalar en varias computadoras:
+
+1. En cada PC:
+   - Crea: C:\publicidad_contenido\
+   - Copia el mismo contenido
+
+2. Instala/ejecuta la aplicación
+
+3. ✅ Todas las PCs usarán la misma ruta fija
+
+
+📊 CAMBIOS EN EL CÓDIGO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Archivo modificado: main.js
+
+Antes:
+  - Buscaba en carpeta del ejecutable
+  - O en carpeta de recursos
+
+Ahora:
+  - Siempre busca en C:\publicidad_contenido
+  - Código simplificado
+  - Más fácil de mantener
+
+
+🔐 GIT COMMIT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Commit realizado:
+   "🔧 Configure fixed path C:\publicidad_contenido"
+
+Para sincronizar con GitHub:
+   git push origin main
+
+
+⚠️ IMPORTANTE PARA EL USUARIO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔔 La carpeta C:\publicidad_contenido\ DEBE existir
+🔔 Si no existe, la aplicación mostrará "0 archivos"
+🔔 Crear la carpeta manualmente si es necesario
+🔔 Verificar permisos de escritura en C:\
+
+
+💡 CONSEJOS DE SOPORTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Si el usuario reporta problemas:
+
+1. Verificar que exista: C:\publicidad_contenido\
+2. Verificar que tenga archivos dentro
+3. Verificar extensiones (.jpg, .png, .mp4)
+4. Probar "Recargar Archivos"
+5. Si no funciona, recrear la carpeta
+
+
+📋 TESTING RÁPIDO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para probar la aplicación:
+
+1. Crea: C:\publicidad_contenido\
+2. Copia 2-3 imágenes de prueba
+3. Ejecuta: Publicidad-Quiosco-Portable.exe
+4. Verifica que detecte los archivos
+5. Presiona F11 para modo quiosco
+6. Verifica que reproduzca correctamente
+
+
+═══════════════════════════════════════════════════════════════
+    ✅ VERSIÓN CON RUTA FIJA - LISTA PARA DISTRIBUCIÓN ✅  
+═══════════════════════════════════════════════════════════════
+
+UBICACIÓN: d:\1 EstudiaProgramando\Publicidad\dist\
+
+ARCHIVOS PRINCIPALES:
+  📄 Publicidad-Quiosco-Portable.exe (79.13 MB)
+  📄 Publicidad Quiosco Setup 1.0.0.exe (96.14 MB)
+  📄 INSTRUCCIONES_RUTA_FIJA.txt
+
+RUTA DE CONTENIDO: C:\publicidad_contenido\
+
+¡Todo listo para distribuir! 🚀
